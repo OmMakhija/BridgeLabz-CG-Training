@@ -23,6 +23,6 @@ public class QuadraticRootFinder {
             System.out.println("Discriminant: " + d + " | Nature: Complex (No Real Roots)");
         }
 
-        sc.close();
+    
     }
 }

@@ -61,6 +61,6 @@ public class FreightTariffCalculator {
         System.out.printf("Hazard Escort Fee : Rs %.2f%n", hazardFee);
         System.out.printf("Priority Total    : Rs %.2f%n", finalTotal);
 
-        scanner.close();
+ 
     }
 }

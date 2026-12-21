@@ -27,6 +27,6 @@ public class ClockAngleCalculator {
 
         System.out.printf("Smaller Hand Angle at %d:%02d -> %.1f degrees%n", hour, minute, angle);
 
-        scanner.close();
+
     }
 }

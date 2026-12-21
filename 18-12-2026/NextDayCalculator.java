@@ -59,6 +59,6 @@ public class NextDayCalculator {
 
         System.out.printf("Next Date: %02d-%02d-%04d%n", nextDay, nextMonth, nextYear);
 
-        scanner.close();
+
     }
 }

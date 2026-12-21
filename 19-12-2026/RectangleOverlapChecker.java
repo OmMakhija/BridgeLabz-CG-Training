@@ -24,6 +24,6 @@ public class RectangleOverlapChecker {
             System.out.println("Zones Overlap: No | Overlap Area: 0 sq.m");
         }
 
-        sc.close();
+
     }
 }

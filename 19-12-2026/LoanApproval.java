@@ -27,6 +27,6 @@ public class LoanApproval {
 
         System.out.println("Loan Decision: " + decision);
 
-        scanner.close();
+
     }
 }

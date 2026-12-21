@@ -19,8 +19,7 @@ public class HotelRoomTariff {
             baseRate = 7000;
         } else {
             System.out.println("Invalid room type.");
-            sc.close();
-            return;
+
         }
 
         double nightlyRate = baseRate;
@@ -39,6 +38,6 @@ public class HotelRoomTariff {
         System.out.println("Nightly Rate : Rs " + nightlyRate);
         System.out.println(nights + "-Night Total: Rs " + total);
 
-        sc.close();
+    
     }
 }
