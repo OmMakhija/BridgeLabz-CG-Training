@@ -6,16 +6,23 @@ The repository is organized by date (`DD-MM-YYYY`), with each folder containing 
 
 ## 📁 Repository Structure
 
-```text
+```
 .
 ├── 18-12-2026/
 │   ├── ClockAngleCalculator.java
 │   ├── FreightTariffCalculator.java
 │   ├── IncomeTaxCalculator.java
 │   └── NextDayCalculator.java
-└── 19-12-2026/
-    ├── HotelRoomTariff.java
-    ├── LoanApproval.java
-    ├── QuadraticRootFinder.java
-    └── RectangleOverlapChecker.java
+├── 19-12-2026/
+│   ├── HotelRoomTariff.java
+│   ├── LoanApproval.java
+│   ├── QuadraticRootFinder.java
+│   └── RectangleOverlapChecker.java
+└── 21-12-2026/
+    ├── AccessRights.java
+    ├── ExactChangeBreakdown.java
+    ├── SmartThermostat.java
+    ├── UniversityScoreConverter.java
+    └── WaterSupplyBill.java
+
 ```
