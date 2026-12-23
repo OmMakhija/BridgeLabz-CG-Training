@@ -35,6 +35,6 @@ public class ParcelPriorityAssigner {
 
         System.out.println("Priority Score: " + score + " | Tier: " + tier);
 
-        sc.close();
+   
     }
 }

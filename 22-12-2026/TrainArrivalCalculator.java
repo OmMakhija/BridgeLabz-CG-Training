@@ -40,6 +40,5 @@ public class TrainArrivalCalculator {
             System.out.println("Arrival Time: " + hStr + ":" + mStr + " (+" + daysAhead + " days)");
         }
 
-        sc.close();
     }
 }

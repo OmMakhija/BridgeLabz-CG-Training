@@ -30,6 +30,6 @@ public class WaterSupplyBill {
             System.out.println("Usage Charge: Rs " + usageCharge + " | Total: Rs " + usageCharge);
         }
 
-        sc.close();
+      
     }
 }

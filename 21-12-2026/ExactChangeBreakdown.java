@@ -33,6 +33,6 @@ public class ExactChangeBreakdown {
 
         System.out.println(result);
 
-        sc.close();
+   
     }
 }

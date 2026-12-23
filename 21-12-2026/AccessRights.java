@@ -50,6 +50,6 @@ public class AccessRights {
 
         System.out.println("Code " + code + " -> View: " + view + " | Edit: " + edit + " | Delete: " + delete);
 
-        sc.close();
+ 
     }
 }

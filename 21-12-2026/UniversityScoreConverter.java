@@ -24,6 +24,6 @@ public class UniversityScoreConverter {
 
         System.out.println("Percentage: " + percentage + "% | Score: " + score + "/10 | Standing: " + standing);
 
-        sc.close();
+
     }
 }

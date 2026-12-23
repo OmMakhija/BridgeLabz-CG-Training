@@ -34,6 +34,5 @@ public class SmartThermostat {
 
         System.out.println("Season: " + seasonName + " | Temp: " + (int) temp + " C -> Mode: " + mode);
 
-        sc.close();
     }
 }
